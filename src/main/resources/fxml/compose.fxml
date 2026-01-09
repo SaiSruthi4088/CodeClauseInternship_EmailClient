@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/25"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.emailclient.controllers.ComposeController"
+      spacing="10"
+      alignment="CENTER"
+      style="-fx-padding: 10;">
+
+    <Label text="To:"/>
+    <TextField fx:id="toField" prefWidth="400"/>
+
+    <Label text="Subject:"/>
+    <TextField fx:id="subjectField" prefWidth="400"/>
+
+    <Label text="Message:"/>
+    <TextArea fx:id="bodyArea" prefWidth="400" prefHeight="200"/>
+
+
+    <Button text="Attach File" onAction="#handleAttachFile"/>
+    <Label fx:id="attachmentLabel" text="No file selected"/>
+
+    <Button text="Send" onAction="#handleSend"/>
+
+</VBox>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/25"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.emailclient.controllers.LoginController"
+      alignment="CENTER"
+      spacing="10">
+
+    <Label text="Email Client Login" />
+
+    <TextField fx:id="emailField" promptText="Email" />
+
+    <PasswordField fx:id="passwordField" promptText="App Password" />
+
+    <Button text="Login" onAction="#handleLogin" />
+
+    <Label fx:id="statusLabel" />
+
+</VBox>
